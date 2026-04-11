@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I am a Master of Engineering candidate at the University of Toronto pursuing power systems engineering, with a focus on modeling, protection, and electromagnetic transient (EMT) analysis. I am seeking opportunities in transmission planning, modeling, protection, or automation where I can contribute to reliable and resilient power system operation.
 <!--
 **LucyXYG/Lucyxyg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
